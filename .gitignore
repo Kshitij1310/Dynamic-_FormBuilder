@@ -11,8 +11,6 @@ build/
 /.vite
 
 # Env files
-.env
-.env.local
 
 # Logs
 npm-debug.log*
@@ -23,7 +21,6 @@ yarn-error.log*
 .DS_Store
 
 # IDEs
-.vscode/
 .idea/
 
 # Optional
@@ -31,3 +28,4 @@ coverage/
 temp_auto_push.bat
 temp_interactive_push.bat
 branch_structure.json
+config.bat
